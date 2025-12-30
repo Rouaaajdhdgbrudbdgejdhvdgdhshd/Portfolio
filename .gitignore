@@ -1,0 +1,17 @@
+# Node modules (dépendances)
+node_modules/
+
+# Fichiers de build / compilation
+dist/
+build/
+
+# Logs
+*.log
+
+# Fichiers locaux / système
+.DS_Store
+*.local
+
+# Configurations éditeur
+.vscode/
+.idea/
