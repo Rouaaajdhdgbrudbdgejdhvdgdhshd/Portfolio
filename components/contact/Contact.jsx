@@ -69,7 +69,7 @@ const Contact = () => {
               <div className="contact__card-content">
                 <h3>GitHub</h3>
                 <span>monprofil</span>
-                <a href="https://github.com/monprofil" className="contact__button">Visit</a>
+                <a href="https://github.com/AmiraSoltani21?tab=repositories" className="contact__button">Visit</a>
               </div>
             </div>
           </div>

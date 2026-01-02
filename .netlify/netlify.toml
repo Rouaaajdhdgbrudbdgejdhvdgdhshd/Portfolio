@@ -10,7 +10,6 @@ headers = []
 publish = "C:\\Users\\LENOVO\\Downloads\\Portfolio-master\\dist"
 publishOrigin = "ui"
 commandOrigin = "ui"
-base = "C:\\Users\\LENOVO\\Downloads\\Portfolio-master"
 command = "npm run build"
 
 [build.environment]

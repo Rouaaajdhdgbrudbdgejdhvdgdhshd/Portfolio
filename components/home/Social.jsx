@@ -19,7 +19,7 @@ const Social = () => {
         </a>
 
         {/* GitHub */}
-        <a href="https://github.com/" className="home__social-icon" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/AmiraSoltani21?tab=repositories" className="home__social-icon" target="_blank" rel="noopener noreferrer">
             <i className="uil uil-github-alt"></i>
         </a>
     </div>

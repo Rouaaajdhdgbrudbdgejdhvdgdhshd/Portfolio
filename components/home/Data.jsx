@@ -5,7 +5,7 @@ import './home.css';
 const Data = () => {
   const [displayText, setDisplayText] = useState('');
   const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  const originalText = "Lezzar Roua";
+  const originalText = "Lezzar Roua ";
   const [iteration, setIteration] = useState(0);
 
   useEffect(() => {
